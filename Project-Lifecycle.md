@@ -1,0 +1,6 @@
+- 8/29/22 - Meetings Folder
+    - Created a [meetings folder](/Meetings/) to hold meeting minutes/descriptions.
+- 8/31/22 - Coordination & Mockups
+    - Coordinated meeting with client
+    - Set up meeting with other design group for client prep
+    - Created a [mockups folder](/Mockups/) to hold app design mockups.
