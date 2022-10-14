@@ -1,6 +1,5 @@
 # Nursing Conference Application
-
-### GDP 1 - Group 7
+- GDP 1 - Group 7
 
 ---
 
